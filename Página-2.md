@@ -1,0 +1,1 @@
+Acho que temos que pensar na interação. Ou seja, outros podem chegar aqui e alterar. Se mudarmos de plataforma, a interação de alteração também muda.
